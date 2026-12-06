@@ -4,25 +4,24 @@ A browser-based prediction game built on **real FIFA World Cup 2026 results**. A
 
 Built for the **HackerEarth VibeCode Arena: FIFA 2026 Showdown** challenge.
 
-
-![Match Day gameplay](screenshot.png)
+![Match Day gameplay](screenshot-gameplay.png)
 
 ---
- 
+
 ## 📸 Screenshots
- 
+
 | Start screen | Making a pick |
 | :---: | :---: |
 | ![Start screen](screenshot-start.png) | ![Gameplay](screenshot-gameplay.png) |
- 
+
 | Correct prediction | Wrong call (shootout result) |
 | :---: | :---: |
 | ![Correct prediction](screenshot-correct.png) | ![Wrong prediction](screenshot-wrong.png) |
- 
+
 | Game over |
 | :---: |
 | ![Game over](screenshot-gameover.png) |
- 
+
 ---
 
 ## ✨ Features

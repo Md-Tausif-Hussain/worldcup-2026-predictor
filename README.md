@@ -57,8 +57,8 @@ Built for the **HackerEarth VibeCode Arena: FIFA 2026 Showdown** challenge.
 No installation needed.
 
 ```bash
-git clone https://github.com/Md-Tausif-Hussain/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Md-Tausif-Hussain/worldcup-2026-predictor.git
+cd worldcup-2026-predictor
 ```
 
 Then simply open `worldcup-predictor.html` in any modern browser.

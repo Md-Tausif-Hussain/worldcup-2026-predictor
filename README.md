@@ -13,7 +13,7 @@ Built for the **HackerEarth VibeCode Arena: FIFA 2026 Showdown** challenge.
  
 | Start screen | Making a pick |
 | :---: | :---: |
-| ![Start screen](docs/screenshot-start.png) | ![Gameplay](docs/screenshot-gameplay.png) |
+| ![Start screen](docs/screenshot-start.png) | ![Gameplay](screenshot-gameplay.png) |
  
 | Correct prediction | Wrong call (shootout result) |
 | :---: | :---: |

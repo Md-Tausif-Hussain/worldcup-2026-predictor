@@ -26,7 +26,7 @@ Built for the **HackerEarth VibeCode Arena: FIFA 2026 Showdown** challenge.
 
 ## ✨ Features
 
-- **Real match data** — 29 actual results from the 2026 tournament (Group Stage through the Quarterfinals), including extra-time wins and penalty shootouts
+- **Real match data** — 28 actual results from the 2026 tournament (Group Stage through the Quarterfinals), including extra-time wins and penalty shootouts
 - **One wrong call ends the game** — a pure sudden-death streak format
 - **Hidden results** — the score and winner are only revealed after you commit to a pick
 - **Three screens** — Start, Match Prediction, and Game Over, with smooth transitions

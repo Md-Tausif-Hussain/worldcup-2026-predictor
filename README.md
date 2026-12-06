@@ -116,9 +116,10 @@ Each match record contains:
 | `stage` | Tournament stage (Group Stage, Round of 32, Round of 16, Quarterfinal) |
 | `date` | Match date |
 | `venue` | Stadium or host location |
+| `w` *(optional)* | Winner (`"A"` or `"B"`) when the score is level, i.e. decided on penalties |
 | `note` *(optional)* | Extra-time or penalty-shootout detail |
 
-Team flags come from the `FLAGS` lookup, and the winner is derived from the score (matches level after 90 minutes carry a `note` explaining who advanced).
+Team flags come from the `FLAGS` lookup. The winner is derived from the score, except for matches still level after extra time, which carry an explicit `w` field (`"A"` or `"B"`) for the team that won on penalties.
 
 **Data notes**
 

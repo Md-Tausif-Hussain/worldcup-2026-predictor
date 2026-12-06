@@ -1,4 +1,4 @@
-# ⚽ Match Day — FIFA World Cup 2026 Predictor
+# ⚽ Match Day - FIFA World Cup 2026 Predictor
 
 A browser-based prediction game built on **real FIFA World Cup 2026 results**. A completed match is loaded with its result hidden — pick the winner before the score is revealed. Get it right and your streak grows. Get it wrong and your run is over.
 

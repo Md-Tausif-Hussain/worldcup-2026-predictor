@@ -80,7 +80,7 @@ Visit `http://localhost:8000`.
 1. Rename `worldcup-predictor.html` to `index.html` (or keep the name and link to it directly).
 2. Go to **Settings → Pages**.
 3. Under **Source**, choose the `main` branch and the `/ (root)` folder, then save.
-4. Your game will be live at `https://md-tausif-hussain.github.io/<your-repo-name>/`.
+4. Your game will be live at `https://md-tausif-hussain.github.io/worldcup-2026-predictor/`.
 
 ---
 

@@ -7,7 +7,22 @@ Built for the **HackerEarth VibeCode Arena: FIFA 2026 Showdown** challenge.
 
 ![Match Day gameplay](screenshot.png)
 
-
+---
+ 
+## 📸 Screenshots
+ 
+| Start screen | Making a pick |
+| :---: | :---: |
+| ![Start screen](docs/screenshot-start.png) | ![Gameplay](docs/screenshot-gameplay.png) |
+ 
+| Correct prediction | Wrong call (shootout result) |
+| :---: | :---: |
+| ![Correct prediction](docs/screenshot-correct.png) | ![Wrong prediction](docs/screenshot-wrong.png) |
+ 
+| Game over |
+| :---: |
+| ![Game over](docs/screenshot-gameover.png) |
+ 
 ---
 
 ## ✨ Features

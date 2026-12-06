@@ -89,6 +89,11 @@ Visit `http://localhost:8000`.
 ```
 .
 ├── worldcup-predictor.html   # Entire app: markup, styles and game logic
+├── screenshot-start.png      # README screenshots
+├── screenshot-gameplay.png
+├── screenshot-correct.png
+├── screenshot-wrong.png
+├── screenshot-gameover.png
 └── README.md
 ```
 

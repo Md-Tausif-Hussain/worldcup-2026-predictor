@@ -174,4 +174,4 @@ GitHub: [@Md-Tausif-Hussain](https://github.com/Md-Tausif-Hussain)
 
 ## 📜 License
 
-Released under the [MIT License](LICENSE). *(Add a `LICENSE` file to your repo, or change this line to whichever license you prefer.)*
+This project is shared for portfolio and demonstration purposes. All rights reserved.

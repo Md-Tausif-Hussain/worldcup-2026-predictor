@@ -3,6 +3,7 @@
 A browser-based prediction game built on **real FIFA World Cup 2026 results**. A completed match is loaded with its result hidden — pick the winner before the score is revealed. Get it right and your streak grows. Get it wrong and your run is over.
 
 Built for the **HackerEarth VibeCode Arena: FIFA 2026 Showdown** challenge.
+🎮 **Play it live:** https://md-tausif-hussain.github.io/worldcup-2026-predictor/
 
 ![Match Day gameplay](screenshot-gameplay.png)
 
@@ -61,7 +62,7 @@ git clone https://github.com/Md-Tausif-Hussain/worldcup-2026-predictor.git
 cd worldcup-2026-predictor
 ```
 
-Then simply open `worldcup-predictor.html` in any modern browser.
+Then simply open `index.html` in any modern browser.
 
 Or serve it locally:
 
@@ -77,18 +78,20 @@ Visit `http://localhost:8000`.
 
 ### Deploy with GitHub Pages
 
-1. Rename `worldcup-predictor.html` to `index.html` (or keep the name and link to it directly).
+This project is hosted with GitHub Pages and is already live at the link above. To host your own copy:
+
+1. Fork or clone this repo.
 2. Go to **Settings → Pages**.
 3. Under **Source**, choose the `main` branch and the `/ (root)` folder, then save.
-4. Your game will be live at `https://md-tausif-hussain.github.io/worldcup-2026-predictor/`.
-
+4. Your game will be live at `https://<your-username>.github.io/worldcup-2026-predictor/`.
+   
 ---
 
 ## 🗂️ Project Structure
 
 ```
 .
-├── worldcup-predictor.html   # Entire app: markup, styles and game logic
+├── index.html                # Entire app: markup, styles and game logic
 ├── screenshot-start.png      # README screenshots
 ├── screenshot-gameplay.png
 ├── screenshot-correct.png
